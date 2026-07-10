@@ -1,0 +1,83 @@
+:root {
+  --text: #6b6375;
+  --text-h: #231823;
+  --bg: #fff8fb;
+  --border: rgba(160, 99, 120, 0.16);
+  --code-bg: rgba(255, 255, 255, 0.7);
+  --accent: #c56f91;
+  --accent-bg: rgba(197, 111, 145, 0.1);
+  --accent-border: rgba(197, 111, 145, 0.4);
+  --social-bg: rgba(244, 243, 236, 0.5);
+  --shadow:
+    rgba(101, 55, 73, 0.12) 0 12px 24px -8px, rgba(101, 55, 73, 0.08) 0 8px 12px -10px;
+
+  --sans: 'Trebuchet MS', 'Avenir Next', 'Segoe UI', sans-serif;
+  --heading: 'Trebuchet MS', 'Avenir Next', 'Segoe UI', sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 16px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--bg);
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 800;
+  color: var(--text-h);
+}
+
+h1 {
+  line-height: 0.95;
+}
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+p {
+  margin: 0;
+}
+
+code {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
